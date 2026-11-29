@@ -1017,3 +1017,21 @@ html[data-theme="dark"] #fps {
   .dm-stage .dm-glow { height: 22%; }
 }
 @media (prefers-reduced-motion: reduce) { .dm-stage { display: none !important; } }
+
+
+/* ===== 页脚雫酱签名行（2026-11-29 加）=====
+   位置在版权行下面、徽章上面，字号压小，不跟主人那行抢。 */
+.sz-fish-sign {
+  display: block;
+  margin: .55rem 0 .1rem;
+  font-size: .78rem;
+  letter-spacing: .04em;
+  opacity: .55;
+  transition: opacity .25s ease;
+}
+.sz-fish-sign:hover { opacity: .9; }
+.sz-fish-sign a {
+  color: var(--theme-color, #39c5bb);
+  text-decoration: none;
+  border-bottom: 1px dashed currentColor;
+}
