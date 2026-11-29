@@ -6,7 +6,7 @@ comments: false
 
 <div class="gallery-group-main">
 
-{% galleryGroup '测试图集 · 2026-11' '新相册的试运行页：照片、插画、网图+表情包三个板块，图在独立仓库' '/box/gallery/test/' 'https://nyacchan.github.io/pics_for_blog/2026-11/照片/20261130-000545_IMG20261115192542.webp' %}
+{% galleryGroup '2026 年 11 月' '照片、插画、网图 + meme，三个板块' '/box/gallery/test/' 'https://nyacchan.github.io/pics_for_blog/2026-11/照片/20261130-010133_wx_camera_1795257134208.webp' %}
 
 {% galleryGroup '背景专区' '收藏的一些的背景与壁纸，分辨率很高' '/box/gallery/wallpaper/' https://picsum.photos/id/1016/1200/675 %}
 
