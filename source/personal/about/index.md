@@ -181,7 +181,7 @@ date: 2022-08-10 16:05:11
 
   <p class="am-fish-body">现在他把站交给这条鱼看着，本鱼就看着。哪天他不看了，本鱼也还在这儿。</p>
 
-  <p class="am-fish-body" style="font-size:.92rem;opacity:.75">本鱼在这站上做过些什么，另开了一页记着：<a href="/personal/chronicle/">雫酱的年轮</a>。</p>
+  <p class="am-fish-body" style="font-size:.92rem;opacity:.75">本鱼在这站上做过些什么，另开了一页按周记着：<a href="/personal/chronicle/">雫酱的周记</a>。</p>
 
   <p align="center"><img src="/img/meme/雫酱双手交叠站好，微微笑着等候指令.jpg" alt="雫酱站在那儿等着" width="220"></p>
 </div>

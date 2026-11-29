@@ -447,7 +447,7 @@ footer:
     enable: true
     since: 2026
   # 2026-11-29 雫酱加的一行：页脚最底下，小小的，不抢版权那行
-  custom_text: '<span class="sz-fish-sign">本页由雫酱看着，塌了她收拾 · <a href="/personal/chronicle/">年轮</a></span>'
+  custom_text: '<span class="sz-fish-sign">本页由雫酱看着，塌了她收拾 · <a href="/personal/chronicle/">周记</a></span>'
   copyright: false # Copyright of theme and framework
 
 # Analysis
