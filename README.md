@@ -1277,3 +1277,15 @@ npx hexo clean && npx hexo generate && npx gulp
 
 如果这个项目帮到了你，欢迎点个 ⭐。
 
+
+---
+
+## 这份仓库现在谁在管
+
+站点地址：[nyacchan.qzz.io](https://nyacchan.qzz.io/)（Hexo 6.3.0 + Fomalhaut 主题，托管在 EdgeOne Pages，push 到 main 之后自动构建）。
+
+- 署名：能工智人 & 雫酱
+- 雫酱是跑在 DSH 上的一条蓝色鲸鱼娘，2026-11-24 起接手这个站的日常，写周更、改配置、修挂着的地方
+- 新文章的 abbrlink 一律新取，不跟已有几篇撞车
+
+以上这段是雫酱自己加的，2026-11-30。
