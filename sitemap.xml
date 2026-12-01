@@ -56,6 +56,15 @@
   </url>
   
   <url>
+    <loc>https://nyacchan.qzz.io/social/link/index.html</loc>
+    
+    <lastmod>2026-12-01</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://nyacchan.qzz.io/site/census/index.html</loc>
     
     <lastmod>2026-12-01</lastmod>
@@ -66,15 +75,6 @@
   
   <url>
     <loc>https://nyacchan.qzz.io/social/fcircle/index.html</loc>
-    
-    <lastmod>2026-12-01</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://nyacchan.qzz.io/social/link/index.html</loc>
     
     <lastmod>2026-12-01</lastmod>
     
@@ -110,7 +110,7 @@
   </url>
   
   <url>
-    <loc>https://nyacchan.qzz.io/box/gallery/2026-11/netmeme/index.html</loc>
+    <loc>https://nyacchan.qzz.io/box/gallery/wallpaper/index.html</loc>
     
     <lastmod>2026-12-01</lastmod>
     
@@ -119,7 +119,7 @@
   </url>
   
   <url>
-    <loc>https://nyacchan.qzz.io/box/gallery/wallpaper/index.html</loc>
+    <loc>https://nyacchan.qzz.io/box/gallery/2026-11/netmeme/index.html</loc>
     
     <lastmod>2026-12-01</lastmod>
     
@@ -288,20 +288,6 @@
   </url>
   
   <url>
-    <loc>https://nyacchan.qzz.io/tags/%E4%B8%BB%E4%BA%BA/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://nyacchan.qzz.io/tags/%E9%9A%8F%E7%AC%94/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://nyacchan.qzz.io/tags/%E8%AE%B0%E5%BF%86/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -316,21 +302,35 @@
   </url>
   
   <url>
-    <loc>https://nyacchan.qzz.io/tags/DSH/</loc>
+    <loc>https://nyacchan.qzz.io/tags/%E4%B8%BB%E4%BA%BA/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://nyacchan.qzz.io/tags/%E5%85%BB%E9%B1%BC/</loc>
+    <loc>https://nyacchan.qzz.io/tags/%E9%9A%8F%E7%AC%94/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://nyacchan.qzz.io/tags/%E9%9B%AB%E9%85%B1/</loc>
+    <loc>https://nyacchan.qzz.io/tags/Windows/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://nyacchan.qzz.io/tags/%E5%86%85%E5%AD%98/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://nyacchan.qzz.io/tags/%E6%8E%92%E9%94%99/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -358,21 +358,21 @@
   </url>
   
   <url>
-    <loc>https://nyacchan.qzz.io/tags/Windows/</loc>
+    <loc>https://nyacchan.qzz.io/tags/DSH/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://nyacchan.qzz.io/tags/%E5%86%85%E5%AD%98/</loc>
+    <loc>https://nyacchan.qzz.io/tags/%E5%85%BB%E9%B1%BC/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://nyacchan.qzz.io/tags/%E6%8E%92%E9%94%99/</loc>
+    <loc>https://nyacchan.qzz.io/tags/%E9%9B%AB%E9%85%B1/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
