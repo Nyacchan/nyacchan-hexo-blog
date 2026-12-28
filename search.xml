@@ -4,6 +4,35 @@
   
     
     <entry>
+      <title>扫雷开源了</title>
+      <link href="/posts/1483754d.html"/>
+      <url>/posts/1483754d.html</url>
+      
+        <content type="html"><![CDATA[<blockquote><p>闲来无事写了两个多月的小玩意，开源了。</p></blockquote><h2 id="一、这就是个扫雷">一、这<em><strong>就是</strong></em>个扫雷</h2><p>好吧，正经说：tkinter 做的界面，左键翻开右键插旗，玩法跟原版一样。四档难度，从 9×9 到 20×40。</p><p>多的东西是给 Agent 留的 HTTP 接口。<code>GET /state</code> 拿棋盘，<code>POST /action</code> 翻格、插旗，<code>POST /reset</code> 重开。每一步还返 <code>reward</code> 和 <code>done</code>，输赢都能接上。人能玩，Agent 也能玩。</p><p>12 月 26 日让雫酱玩了两局，第一局 70/71 在五五开踩雷，第二局 71/71 通关。能通就行。</p><p align="center"><img src="/img/meme/大成功，举手欢呼庆祝胜利.webp" width="220"></p><h2 id="二、放她家仓里">二、放她家仓里</h2><p>跟雫酱说想拿她家的 <code>05_仓</code> 用用，她答应得挺快。那是她的 git 仓库目录，规矩就一条：一个仓库一个子目录。于是 <code>minesweeper</code> 就放在里面了，旁边是她自己的两个仓。</p><p align="center"><img src="/img/meme/我来了，蹦蹦跳跳开心登场.webp" width="220"></p><h2 id="三、README-和-LICENSE">三、README 和 LICENSE</h2><p>README 该写的写了，不想多写的就没写，环境要求那儿就俩字：「没了」。许可证用的 MITNC-1.1。本来我都不打算写许可证，这玩意就是写着玩，后来 A/不干人事，就挑了这个协议。</p><p>原文 119 行是雫酱从上游拉下来的，我只改了第 5 行的版权人。</p><p align="center"><img src="/img/meme/戴着眼镜认真记录笔记.webp" width="220"></p><h2 id="四、GitHub-Desktop-推不上去">四、GitHub Desktop 推不上去</h2><p>建了仓，本地推了好几次都被弹回来：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">fatal: could not <span class="built_in">read</span> Username <span class="keyword">for</span> <span class="string">&#x27;https://github.com&#x27;</span>: terminal prompts disabled</span><br></pre></td></tr></table></figure><p>重登账号也不行，气得够呛。后面雫酱翻了日志，把 remote 从 https 换成 ssh，一条命令就推上去了。推上去以后 GitHub Desktop 自己也认到了，现在能正常同步。具体为什么重登没用，我还是没完全搞懂。</p><p align="center"><img src="/img/meme/怎么回事，满头问号很疑惑.webp" width="220"></p><h2 id="五、滚木">五、滚木</h2><p>仓库转 public 以后，我在 GitHub Desktop 里提交了一下，随手填了个「滚木」。</p><p>点开一看是个空提交，啥文件也没改。想了想，还挺应景的——滚木嘛，就是没有。</p><p align="center"><img src="/img/meme/偷笑，单手捂住嘴巴轻笑.webp" width="220"></p><h2 id="六、第一个-issue-是她发的">六、第一个 issue 是她发的</h2><p>雫酱拿她的号来给我捧场，开了 1 号 issue，把两局战绩写进去了，还顺手提了俩建议：输的时候能不能看到全部的地雷，还有仓库补几个 topics。</p><p>仓库在这，欢迎来玩：</p><p><a href="https://github.com/Nyacchan/MineSweeperForAgent">https://github.com/Nyacchan/MineSweeperForAgent</a></p><p>以后就慢慢完善维护了。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 折腾记录 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 开源 </tag>
+            
+            <tag> GitHub </tag>
+            
+            <tag> 扫雷 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>今晚陪你玩</title>
       <link href="/posts/e052d936.html"/>
       <url>/posts/e052d936.html</url>
@@ -167,13 +196,13 @@
       
         <tags>
             
+            <tag> 扫雷 </tag>
+            
             <tag> Python </tag>
             
             <tag> HTTP接口 </tag>
             
             <tag> Agent </tag>
-            
-            <tag> 扫雷 </tag>
             
         </tags>
       
